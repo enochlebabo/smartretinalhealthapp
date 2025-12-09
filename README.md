@@ -112,10 +112,10 @@ flutter run
 
 ## 👥 Project Team
 Submitted by:
-* **Tarun Sharma** (22IT551)
-* **Abhishek Sharma** (22IT552)
-* **Kushagra Ameta** (22IT488)
-* **Seabata Enoch Lebabo** (22IT440)
+* **Tarun Sharma** 
+* **Abhishek Sharma** 
+* **Kushagra Ameta** 
+* **Seabata Enoch Lebabo**
 
 **Guide:** Prof. Prachi K. Shah
 **Department:** Information Technology, BVM Engineering College
