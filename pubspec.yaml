@@ -1,0 +1,46 @@
+name: retinal_ai_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core Database
+  supabase_flutter: ^2.6.0
+  
+  # UI & Media
+  image_picker: ^1.1.2
+  google_fonts: ^6.2.1
+  url_launcher: ^6.3.0
+  
+  # Chat (Locked Versions for Compatibility)
+  flutter_chat_ui: ^1.6.15
+  flutter_chat_types: ^3.6.2
+  
+  # Utilities
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  
+  # Dashboards
+  fl_chart: ^0.68.0
+  table_calendar: ^3.1.2
+  flutter_markdown: ^0.7.7+1
+  provider: ^6.1.5+1
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  google_generative_ai: ^0.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
