@@ -8,7 +8,7 @@ Future<void> main() async {
 
   await Supabase.initialize(
     url: 'https://erxjuzmejamwspzcrvvm.supabase.co',
-    anonKey: 'sb_publishable_C1NKX5DNpfhu5GkFi19VqA_u1001kP2',
+    anonKey: '###',
   );
 
   runApp(const RetinalAIApp());
