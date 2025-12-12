@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
 
 // --- UPDATED API KEY ---
-const String GEMINI_API_KEY = "AIzaSyB2Zu0VF0OdUFCBN5K3MiVI4DJN61Ggj8M";
+const String GEMINI_API_KEY = "###";
 const Color primaryBlue = Color.fromARGB(255, 85, 154, 233);
 
 class Message {
